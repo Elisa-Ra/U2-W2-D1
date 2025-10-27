@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <main>
+      <h1 class="text-center">Pratica con il Grid System</h1>
+      <!-- ESERCIZIO 1: Crea tre colonne con background blu e breakpoint medio, testo bianco e padding 3, opzionale il bordo nero -->
+      <div class="container">
+        <h2 class="text-center">Esercizio 1</h2>
+        <div class="row">
+          <div
+            class="col col-12 col-md-4 bg-primary text-white p-5 border border-dark"
+          >
+            Colonna 1
+          </div>
+          <div
+            class="col col-12 col-md-4 bg-primary text-white p-5 border border-dark"
+          >
+            Colonna 2
+          </div>
+          <div
+            class="col col-12 col-md-4 bg-primary text-white p-5 border border-dark"
+          >
+            Colonna 3
+          </div>
+        </div>
+      </div>
+
+      <!-- ESERCIZIO 2: Crea tre colonne con background giallo di uguale larghezza. Sui dispositivi mobili e tablet le colonne si impilano automaticamente. Su schermi medi si disporranno orizzontalmente. Il testo dovrà essere nero e con padding 3, opzionale il bordo nero. -->
+      <div class="container">
+        <h2 class="text-center">Esercizio 2</h2>
+        <div class="row text-black">
+          <div class="col-lg-4 bg-warning p-5 border border-dark">
+            Colonna 1
+          </div>
+          <div class="col-lg-4 bg-warning p-5 border border-dark">
+            Colonna 2
+          </div>
+          <div class="col-lg-4 bg-warning p-5 border border-dark">
+            Colonna 3
+          </div>
+        </div>
+      </div>
+
+      <!-- ESERCIZIO 3: Crea tante griglie quanti sono i breakpoint disponibili, in ognuna di esse avrai 3 colonne all'interno, dapprima incolonnate, e successivamente a scalare una dopo l'altra, si disporranno in orizzontale. La prima griglia, che rappresenta il mobile, dovrà avere gli elementi in linea da subio. Dalla seconda in poi, ogni griglia allineerà i propri elementi ad un breakpoint successivo rispetto la precedente. Il background sarà verde, testo bianco e con padding 3, opzionale il bordo nero. -->
+      <h2 class="text-center">Esercizio 3</h2>
+      <div class="container">
+        <div class="row">
+          <div class="col bg-success text-white p-5 border border-dark">
+            Extra Small
+          </div>
+          <div class="col bg-success text-white p-5 border border-dark">
+            Extra Small
+          </div>
+          <div class="col bg-success text-white p-5 border border-dark">
+            Extra Small
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-sm bg-success text-white p-5 border border-dark">
+            Small (sm)
+          </div>
+          <div class="col-sm bg-success text-white p-5 border border-dark">
+            Small (sm)
+          </div>
+          <div class="col-sm bg-success text-white p-5 border border-dark">
+            Small (sm)
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-md bg-success text-white p-5 border border-dark">
+            Medium (md)
+          </div>
+          <div class="col-md bg-success text-white p-5 border border-dark">
+            Medium (md)
+          </div>
+          <div class="col-md bg-success text-white p-5 border border-dark">
+            Medium (md)
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-lg bg-success text-white p-5 border border-dark">
+            Large (lg)
+          </div>
+          <div class="col-lg bg-success text-white p-5 border border-dark">
+            Large (lg)
+          </div>
+          <div class="col-lg bg-success text-white p-5 border border-dark">
+            Large (lg)
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-xl bg-success text-white p-5 border border-dark">
+            Extra Large (xl)
+          </div>
+          <div class="col-xl bg-success text-white p-5 border border-dark">
+            Extra Large (xl)
+          </div>
+          <div class="col-xl bg-success text-white p-5 border border-dark">
+            Extra Large (xl)
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-xxl bg-success text-white p-5 border border-dark">
+            Extra Extra Large (xxl)
+          </div>
+          <div class="col-xxl bg-success text-white p-5 border border-dark">
+            Extra Extra Large (xxl)
+          </div>
+          <div class="col-xxl bg-success text-white p-5 border border-dark">
+            Extra Extra Large (xxl)
+          </div>
+        </div>
+      </div>
+
+      <!-- ESERCIZIO 4: Crea tre colonne per schermi desktop, con le due laterali uguali quella centrale diversa dalle altre (ricorda che le colonne della griglia dovrebbero sommarsi fino a dodici per ogni singolo blocco orizzontale). Background rosso, testo bianco e con padding 3, opzionale il bordo nero. -->
+      <div class="container">
+        <h2 class="text-center">Esercizio 4</h2>
+        <div class="row">
+          <div class="col-xl-3 bg-danger text-white p-5 border border-dark">
+            Extra Large (xl)
+          </div>
+          <div class="col-xl-6 bg-danger text-white p-5 border border-dark">
+            Extra Large (xl)
+          </div>
+          <div class="col-xl-3 bg-danger text-white p-5 border border-dark">
+            Extra Large (xl)
+          </div>
+        </div>
+      </div>
+
+      <!-- ESERCIZIO 5: Crea due colonne di diversa misura, da desktop in poi, con all'interno della colonna più grande altre due colonne annidate (di uguale larghezza). Per le dimensioini dei dispositivi mobili e tablet queste colonne e le loro colonne annidate si impileranno verticalmente. Backgroun azzurro per le colonne esterne e grigio per quelle annidate. Testo bianco e con padding 3, opzionale il bordo nero. -->
+      <div class="container">
+        <h2 class="text-center">Esercizio 5</h2>
+        <div class="row">
+          <div class="col-xl-3 bg-info text-white p-5 border border-dark">
+            Extra Large (xl)
+          </div>
+          <div class="col-xl bg-info text-white p-5 border border-dark">
+            Extra Large (xl)
+            <div class="row">
+              <div
+                class="col-12 col-sm-12 col-md-12 col-lg col-xl col-xl bg-secondary text-white p-5 border border-dark"
+              >
+                Annidata 1
+              </div>
+              <div
+                class="col-12 col-sm-12 col-md-12 col-lg col-xl col-xl bg-secondary text-white p-5 border border-dark"
+              >
+                Annidata 2
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ESERCIZIO 6: Crea due colonne per desktop, la seconda deve spostarsi di due posizioni. Background scuro, testo bianco e con padding 3. -->
+      <div class="container">
+        <h2 class="text-center">Esercizio 6</h2>
+        <div class="row">
+          <div class="col-xl-3 bg-dark text-white p-5">Colonna 1</div>
+          <div class="col-xl-3 offset-md-6 bg-dark text-white p-5">
+            Colonna 2
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
